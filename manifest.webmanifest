@@ -1,0 +1,16 @@
+{
+  "name": "Furniture Tech EN",
+  "short_name": "Furniture EN",
+  "description": "Tiếng Anh kỹ thuật tủ bếp Mỹ cho đội kỹ thuật: 78 buổi, nghe – nói – đọc – viết.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15122A",
+  "theme_color": "#3A3285",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
